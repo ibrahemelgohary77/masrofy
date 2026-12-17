@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --c-background: #fff8f2;
+  --c-surface: #ffffff;
+  --c-input-bg: #fffcfa;
+  --c-reader-bg: #fffdf9;
+  --c-nav-bg: rgba(255, 255, 255, 0.95);
+  --c-text: #17213d;
+  --c-muted: #61708a;
+  --c-line: #e8e5ef;
+  --c-divider: #f0eef5;
+  --c-grid-line: #efece6;
+  --c-purple: #6747f5;
+  --c-purple-dark: #4a2ed1;
+  --c-purple-soft: #eee9ff;
+  --c-purple-border: #d8d0ff;
+  --c-aqua: #27c3b1;
+  --c-aqua-dark: #147f75;
+  --c-aqua-btn: #147f75;
+  --c-aqua-soft: #ddf8f2;
+  --c-aqua-border: #b8ede3;
+  --c-yellow: #ffc94f;
+  --c-yellow-soft: #fff1c9;
+  --c-amber-text: #9a6900;
+  --c-amber-btn: #9a6900;
+  --c-amber-border: #f3d999;
+  --c-coral: #ff6b58;
+  --c-coral-soft: #ffe5df;
+  --c-coral-border: #f7b4ac;
+  --c-red: #d94c55;
+  --c-red-btn: #d94c55;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-background: #0f1320;
+  --c-surface: #181e30;
+  --c-input-bg: #1e263d;
+  --c-reader-bg: #121726;
+  --c-nav-bg: rgba(24, 30, 48, 0.94);
+  --c-text: #f3f5fa;
+  --c-muted: #9aa7c4;
+  --c-line: #2a3450;
+  --c-divider: #242d46;
+  --c-grid-line: #28324d;
+  --c-purple: #7a5cff;
+  --c-purple-dark: #c5b6ff;
+  --c-purple-soft: #262048;
+  --c-purple-border: #453a80;
+  --c-aqua: #2dd4bf;
+  --c-aqua-dark: #52e5d2;
+  --c-aqua-btn: #0e7c71;
+  --c-aqua-soft: #133334;
+  --c-aqua-border: #205c57;
+  --c-yellow: #ffd166;
+  --c-yellow-soft: #332914;
+  --c-amber-text: #ffd466;
+  --c-amber-btn: #a66d00;
+  --c-amber-border: #5e4b1e;
+  --c-coral: #ff7a68;
+  --c-coral-soft: #381d22;
+  --c-coral-border: #6e3439;
+  --c-red: #ff7d85;
+  --c-red-btn: #c83944;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--c-background);
+    color: var(--c-text);
+    font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    direction: rtl;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+}

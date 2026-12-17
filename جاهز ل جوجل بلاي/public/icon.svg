@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6747F5" />
+      <stop offset="100%" stop-color="#4A2ED1" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="410" cy="108" r="56" fill="#FFC94F" opacity="0.22" />
+  <circle cx="104" cy="406" r="68" fill="#27C3B1" opacity="0.22" />
+  <!-- Wallet body -->
+  <rect x="116" y="162" width="280" height="200" rx="44" fill="#FFFFFF" />
+  <rect x="116" y="162" width="280" height="62" rx="31" fill="#DDF8F2" />
+  <!-- Wallet clasp -->
+  <rect x="304" y="232" width="104" height="64" rx="24" fill="#27C3B1" />
+  <circle cx="338" cy="264" r="13" fill="#FFFFFF" />
+  <!-- Sparkle / star -->
+  <path d="M214 214 L228 248 L262 262 L228 276 L214 310 L200 276 L166 262 L200 248 Z" fill="#6747F5" />
+  <circle cx="268" cy="212" r="10" fill="#FFC94F" />
+</svg>

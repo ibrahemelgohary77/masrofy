@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6747F5" />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("@masrofy/dark-mode/v1") === "dark") {
+            document.documentElement.dataset.theme = "dark";
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute("content", "#0F1320");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="مصروفي" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>مصروفي — مدربك المالي الشخصي</title>
+    <meta name="description" content="مدربك المالي الشخصي باللهجة المصرية — رحلة واحدة واضحة لفهم فلوسك، درس عملي، ومتابعة يومية لمصروفاتك." />
+    <meta property="og:title" content="مصروفي — مدربك المالي الشخصي" />
+    <meta property="og:description" content="مدربك المالي الشخصي باللهجة المصرية — رحلة واحدة واضحة لفهم فلوسك، درس عملي، ومتابعة يومية لمصروفاتك." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,6 @@
+{
+  "name": "مصروفي",
+  "description": "مدربك المالي الشخصي باللهجة المصرية — رحلة واحدة واضحة لفهم فلوسك، درس عملي، ومتابعة يومية لمصروفاتك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
